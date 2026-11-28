@@ -1,0 +1,37 @@
+returns team|bộ phận đổi trả|She works in the returns team.|B1|wh
+return reason|lý do trả hàng|Please choose a return reason.|A2|sh
+wrong size|sai cỡ|I returned the shirt because it was the wrong size.|A1|sh
+wrong colour|sai màu|They sent me the wrong colour.|A1|sh
+not as described|không đúng mô tả|The item was not as described.|B1|sh
+tags still on|còn nguyên mác|Returns must have the tags still on.|B1|sh
+unused item|hàng chưa sử dụng|We only accept unused items.|B1|sh
+original packaging|bao bì gốc|Keep the original packaging.|B1|sh
+return window|thời hạn đổi trả|The return window is 7 days.|B1|sh
+free returns|đổi trả miễn phí|We offer free returns.|A2|sh
+store credit|tín dụng mua hàng|You can get store credit instead.|B1|sh
+restock|đưa hàng trở lại kệ|We restock returned items the same day.|B1|wh
+loose button|cúc áo bị lỏng|The jacket has a loose button.|A2|sh
+write off|xóa sổ (hàng hỏng)|We wrote off ten damaged items.|B2|wh
+returns rate|tỷ lệ trả hàng|Our returns rate is 8 percent.|B1|sc
+product photo|ảnh sản phẩm|The product photo looks different.|A2|sh
+size chart|bảng size|Check the size chart before you order.|A2|sh
+five-star review|đánh giá năm sao|We got a five-star review.|A2|sh
+live stream sale|bán hàng livestream|She sells clothes in a live stream sale.|B1|sh
+shopping cart|giỏ hàng|My shopping cart has three items.|A2|sh
+order history|lịch sử đơn hàng|Look in your order history.|A2|sh
+delivery status|trạng thái giao hàng|Check the delivery status in the app.|A2|tr
+fake product|hàng giả|Be careful of fake products.|A2|sh
+genuine product|hàng chính hãng|Is this a genuine product?|B1|sh
+trousers|quần dài|These trousers are too long.|A1|sh
+sneakers|giày thể thao|My sneakers are dirty.|A1|sh
+loose fit|dáng rộng|I like a loose fit.|B1|sh
+I'd like to return this.|Tôi muốn trả lại món này.|Excuse me, I'd like to return this.|A2|kn
+It doesn't fit.|Nó không vừa.|I tried it on, but it doesn't fit.|A1|kn
+Do you have a bigger size?|Có cỡ lớn hơn không?|Do you have a bigger size?|A1|kn
+Can I get a refund?|Tôi được hoàn tiền không?|It's broken. Can I get a refund?|A2|kn
+I've changed my mind.|Tôi đổi ý rồi.|Sorry, I've changed my mind.|A2|kn
+It looks different from the photo.|Trông khác với ảnh.|The bag looks different from the photo.|A2|kn
+Do you have it in black?|Có màu đen không?|I like this. Do you have it in black?|A1|kn
+It suits you.|Hợp với bạn đấy.|That colour really suits you.|A2|kn
+I'll take a smaller one.|Tôi lấy cỡ nhỏ hơn.|This is too big. I'll take a smaller one.|A2|kn
+Where's the fitting room?|Phòng thử đồ ở đâu?|Excuse me, where's the fitting room?|A1|kn
