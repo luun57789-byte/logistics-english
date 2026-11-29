@@ -1,0 +1,39 @@
+make plans|lên kế hoạch|Let's make plans for the weekend.|A2|gt
+cancel plans|hủy kế hoạch|I had to cancel plans because of work.|A2|gt
+change of plan|thay đổi kế hoạch|There's a change of plan.|B1|gt
+arrange a meeting|sắp xếp cuộc họp|Can you arrange a meeting for Tuesday?|B1|wk
+move the meeting|dời cuộc họp|Can we move the meeting to 3 p.m.?|B1|wk
+calendar invite|lời mời lịch họp|I sent you a calendar invite.|B1|wk
+busy schedule|lịch kín|I have a busy schedule this week.|A2|wk
+free slot|khung giờ trống|Do you have a free slot on Friday?|B1|wk
+book a flight|đặt vé máy bay|I booked a flight to Hanoi.|A2|tv
+flight time|giờ bay|What's your flight time?|A2|tv
+departure time|giờ khởi hành|The departure time is 6:15.|A2|tv
+arrival time|giờ đến|What's the arrival time?|A2|tv
+early flight|chuyến bay sớm|I have an early flight tomorrow.|A2|tv
+night flight|chuyến bay đêm|We're taking a night flight.|A2|tv
+airport pickup|đón ở sân bay|Do you need an airport pickup?|B1|tv
+see off|tiễn|We saw him off at the airport.|B1|tv
+welcome back|chào mừng trở lại|Welcome back! How was Japan?|A1|gt
+dinner party|tiệc tối|We're having a dinner party on Saturday.|A2|gt
+in-laws|nhà chồng/nhà vợ|We're visiting my in-laws this weekend.|B1|gt
+twin brother|anh/em sinh đôi|He has a twin brother.|A2|gt
+only child|con một|I'm an only child.|A2|gt
+this afternoon|chiều nay|I'm calling the supplier this afternoon.|A1|wk
+tomorrow morning|sáng mai|The truck is coming tomorrow morning.|A1|wk
+end of the month|cuối tháng|We pay at the end of the month.|A2|sc
+next shipment|lô hàng tiếp theo|The next shipment is on Thursday.|A2|sc
+planned delivery|lịch giao dự kiến|The planned delivery is 10 December.|B1|sc
+confirmed booking|đặt chỗ đã xác nhận|We have a confirmed booking on that vessel.|B1|oc
+customer meeting|họp với khách hàng|I'm having a customer meeting on Friday.|B1|wk
+weekly call|cuộc gọi hằng tuần|We have a weekly call with the agent.|B1|cm
+What are you doing tonight?|Tối nay bạn làm gì?|What are you doing tonight? Want to eat out?|A1|kn
+I've got plans.|Tôi có hẹn rồi.|Sorry, I've got plans on Saturday.|A2|kn
+Are you free on Friday?|Thứ Sáu bạn rảnh không?|Are you free on Friday for lunch?|A1|kn
+I'm busy that day.|Hôm đó tôi bận.|Sorry, I'm busy that day.|A1|kn
+How about Sunday?|Chủ nhật thì sao?|Saturday is no good. How about Sunday?|A1|kn
+It's a date.|Hẹn vậy nhé.|Sunday at 7? It's a date.|B1|kn
+Let me check my calendar.|Để tôi xem lịch.|Next Tuesday? Let me check my calendar.|A2|kn
+Can we reschedule?|Mình dời lịch được không?|Something came up. Can we reschedule?|B1|kn
+I'm looking forward to it.|Tôi rất mong chờ.|See you at the party. I'm looking forward to it.|A2|kn
+See you there.|Gặp nhau ở đó nhé.|The café on Le Loi Street? See you there.|A1|kn
