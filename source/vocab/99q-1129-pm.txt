@@ -1,0 +1,33 @@
+take a day off|nghỉ một ngày|I'm taking a day off on Friday.|A2|wk
+leave request|đơn xin nghỉ|Fill in the leave request form.|B1|wk
+cover my work|làm thay việc của tôi|Huong will cover my work.|B1|wk
+handover note|ghi chú bàn giao|I'll write a handover note.|B1|wk
+urgent matter|việc gấp|Call me only for urgent matters.|B1|wk
+doctor's appointment|lịch hẹn bác sĩ|I have a doctor's appointment at 10.|A2|hl
+half day|nửa ngày|Can I take a half day?|A2|wk
+morning off|nghỉ buổi sáng|I'd like the morning off tomorrow.|A2|wk
+unpaid leave|nghỉ không lương|She took two weeks of unpaid leave.|B1|wk
+maternity leave|nghỉ thai sản|She's on maternity leave.|B1|wk
+leave balance|số ngày phép còn lại|Check your leave balance in the app.|B1|wk
+approve leave|duyệt nghỉ phép|The manager approved my leave.|B1|wk
+shared drive|ổ dữ liệu chung|Save it on the shared drive.|B1|wk
+HR department|phòng nhân sự|Ask the HR department.|A2|wk
+line manager|quản lý trực tiếp|Talk to your line manager first.|B1|wk
+get married|kết hôn|My sister is getting married.|A1|gt
+wedding invitation|thiệp cưới|I got a wedding invitation.|A2|gt
+death anniversary|đám giỗ|We have a death anniversary at my grandma's.|B1|gt
+overnight train|tàu đêm|We took the overnight train.|A2|tv
+pack a bag|xếp đồ vào túi|I need to pack a bag tonight.|A2|tv
+leave early|về sớm|Can I leave early today?|A1|wk
+come in late|đến muộn|I'll come in late tomorrow.|A2|wk
+make up the hours|làm bù giờ|I'll make up the hours next week.|B1|wk
+shift cover|người làm thay ca|We need shift cover for Saturday.|B1|wh
+short-staffed|thiếu người|We're short-staffed today.|B1|wh
+busy period|giai đoạn bận rộn|December is a busy period.|A2|sc
+Can I take Friday off?|Tôi nghỉ thứ Sáu được không?|Boss, can I take Friday off?|A2|kn
+Something came up.|Có việc đột xuất.|Sorry, something came up. I can't come.|B1|kn
+I'll make it up.|Tôi sẽ bù lại.|I'm leaving early, but I'll make it up.|B1|kn
+Enjoy your day off!|Tận hưởng ngày nghỉ nhé!|See you Monday. Enjoy your day off!|A2|kn
+My condolences.|Xin chia buồn.|I heard about your grandfather. My condolences.|B1|kn
+Thanks for covering for me.|Cảm ơn đã làm thay tôi.|Thanks for covering for me yesterday.|B1|kn
+Have a good trip home!|Về quê vui nhé!|Have a good trip home!|A2|kn
