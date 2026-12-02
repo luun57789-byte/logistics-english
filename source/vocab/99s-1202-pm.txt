@@ -1,0 +1,38 @@
+restocking fee|phí nhập lại kho|The shop charges a restocking fee for opened items.|B1|ec
+short delivery|giao thiếu hàng|We had a short delivery of ten boxes.|B1|wh
+over delivery|giao thừa hàng|The supplier made an over delivery by mistake.|B1|wh
+conditioner|dầu xả|Use conditioner after shampoo.|A2|dl
+cash machine|máy rút tiền|Is there a cash machine in the mall?|A2|sh
+bank card|thẻ ngân hàng|I left my bank card at home.|A2|sh
+washing-up liquid|nước rửa bát|We are out of washing-up liquid.|A2|fo
+treadmill|máy chạy bộ|I run on the treadmill when it rains.|A2|sp
+break room|phòng nghỉ|Lunch is in the break room.|A2|wk
+Keep me posted.|Cập nhật cho tôi nhé.|Keep me posted on the shipment.|B1|kn
+You made my day.|Bạn làm tôi vui cả ngày.|Thanks for the coffee. You made my day.|B1|kn
+yard fee|phí lưu bãi|The yard fee starts after five free days.|B1|po
+lift-on lift-off fee|phí nâng hạ|The lift-on lift-off fee is paid at the port.|B1|po
+container washing|vệ sinh container|The line charged us for container washing.|B1|po
+container repair|sửa chữa container|The box needs container repair before loading.|B1|po
+damaged seal|kẹp chì bị hỏng|The driver found a damaged seal at the gate.|B1|cs
+weighbridge ticket|phiếu cân xe|Keep the weighbridge ticket for the customs file.|B1|tr
+strapping band|dây đai nhựa|Use a strapping band to hold the cartons.|B1|wh
+corner board|nẹp góc|Put a corner board on each side of the pallet.|B1|wh
+space is tight|chỗ trên tàu khan hiếm|Space is tight on this route next week.|B1|sp
+rate validity|thời hạn giá cước|The rate validity is until the end of the month.|B1|sp
+clothes hanger|móc treo quần áo|Can I borrow a clothes hanger?|A2|dl
+dripping tap|vòi nước bị rỉ|The dripping tap kept me awake.|B1|dl
+cold medicine|thuốc cảm|Do you have any cold medicine?|A2|hl
+upset stomach|đau bụng, rối loạn tiêu hóa|I have an upset stomach after that seafood.|B1|hl
+top up|nạp tiền|I need to top up my phone.|A2|sh
+contactless|thanh toán chạm|You can pay contactless here.|B1|sh
+extra spicy|thật cay|I'd like it extra spicy.|A2|fo
+five-a-side football|bóng đá năm người|We play five-a-side football on Thursdays.|A2|sp
+personal best|thành tích tốt nhất cá nhân|She ran a personal best in the race.|B1|sp
+departure gate|cửa ra máy bay|The departure gate has changed to 12.|A2|tv
+delayed flight|chuyến bay bị hoãn|Our delayed flight left two hours late.|A2|tv
+production target|chỉ tiêu sản xuất|We met the production target this week.|B1|fc
+Give me a call.|Gọi cho tôi nhé.|Give me a call when you get to the port.|A2|kn
+Will do.|Sẽ làm ngay.|Send me the invoice? Will do.|A2|kn
+air conditioner remote|điều khiển điều hòa|Where is the air conditioner remote?|A2|dl
+parking ticket|vé gửi xe|Don't lose your parking ticket.|A2|tv
+Could you speak up?|Bạn nói to hơn được không?|Sorry, could you speak up? It's noisy here.|A2|kn
