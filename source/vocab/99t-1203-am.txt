@@ -1,0 +1,27 @@
+tally sheet|phiếu kiểm đếm|The driver signed the tally sheet.|B1|wh
+shipping area|khu xuất hàng|The orders are ready in the shipping area.|A2|wh
+step ladder|thang gấp|Use the step ladder for the top shelf.|A2|wh
+box cutter|dao rọc giấy|Be careful with the box cutter.|A2|wh
+order cut-off time|giờ chốt đơn|Our order cut-off time is 3 p.m.|B1|ec
+x-ray|chụp X-quang|I need an x-ray of my arm.|A2|hl
+school run|đưa đón con đi học|I do the school run every morning.|B1|dl
+parents' meeting|họp phụ huynh|There is a parents' meeting on Saturday.|A2|dl
+packed lunch|cơm hộp mang theo|I bring a packed lunch to work.|A2|fo
+flat battery|hết pin|My phone has a flat battery.|A2|tc
+I'll be right back.|Tôi quay lại ngay.|Wait here. I'll be right back.|A2|kn
+Good point.|Ý hay đấy.|Good point. Let's ask the driver.|A2|kn
+Thanks for your patience.|Cảm ơn bạn đã kiên nhẫn.|Thanks for your patience. The goods are ready.|B1|kn
+Can I ask a favour?|Tôi nhờ một việc được không?|Can I ask a favour? Could you sign this?|A2|kn
+Here you go.|Của bạn đây.|Here you go, the delivery note.|A2|kn
+Excuse me, is this seat free?|Xin lỗi, chỗ này có ai ngồi chưa?|Excuse me, is this seat free? Yes, sit down.|A2|kn
+What a shame!|Tiếc quá!|The match was cancelled? What a shame!|A2|kn
+dock schedule|lịch dock|Please check the dock schedule for today.|B1|wh
+broken pallet|pallet bị gãy|Don't use a broken pallet.|A2|wh
+crushed box|hộp bị móp|Two crushed boxes arrived today.|A2|wh
+bread roll|bánh mì|I had a bread roll for breakfast.|A2|fo
+dirty dishes|bát đĩa bẩn|Who left the dirty dishes?|A2|dl
+jogging|chạy bộ|I go jogging in the park.|A2|sp
+factory gate|cổng nhà máy|Meet me at the factory gate.|A2|fc
+I'll text you.|Tôi sẽ nhắn tin cho bạn.|I'll text you the address.|A2|kn
+Are you free tonight?|Tối nay bạn rảnh không?|Are you free tonight? Let's have dinner.|A2|kn
+I'll take care of it.|Để tôi lo.|Don't worry. I'll take care of it.|A2|kn
