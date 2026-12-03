@@ -1,0 +1,20 @@
+high temperature|sốt cao|My son has a high temperature.|A2|hl
+medicine bottle|lọ thuốc|Keep the medicine bottle away from children.|A2|hl
+twice a day|hai lần mỗi ngày|Take the tablets twice a day.|A2|hl
+office chair|ghế văn phòng|My office chair is broken.|A2|wk
+printer jam|kẹt giấy máy in|There's a printer jam again.|A2|wk
+deposit payment|tiền đặt cọc|We need a 30 per cent deposit payment.|B1|fn
+overdue invoice|hóa đơn quá hạn|We have three overdue invoices.|B1|fn
+sample order|đơn hàng mẫu|We sent a sample order by air.|A2|sc
+minimum order|số lượng đặt hàng tối thiểu|The minimum order is one pallet.|B1|sc
+supplier list|danh sách nhà cung cấp|Add them to our supplier list.|A2|sc
+beef noodle soup|phở bò|I had beef noodle soup for breakfast.|A2|fo
+beach umbrella|ô che nắng bãi biển|Can we rent a beach umbrella?|A2|tv
+swimsuit|đồ bơi|I forgot my swimsuit.|A2|tv
+cable car|cáp treo|We took the cable car up the mountain.|A2|tv
+morning exercise|tập thể dục buổi sáng|My parents do morning exercise in the park.|A2|sp
+sports day|ngày hội thể thao|Our company has a sports day in May.|A2|sp
+I'm feeling better.|Tôi thấy khỏe hơn rồi.|Thanks, I'm feeling better.|A2|kn
+I'm off today.|Hôm nay tôi nghỉ.|Call Nam. I'm off today.|A2|kn
+Who's calling, please?|Ai đang gọi vậy ạ?|Hello, who's calling, please?|A2|kn
+Could you repeat that?|Bạn nhắc lại được không?|Sorry, could you repeat that?|A2|kn
