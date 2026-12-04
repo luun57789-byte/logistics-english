@@ -1,0 +1,19 @@
+walk in|vào không cần hẹn trước|You can walk in, no booking needed.|A2|dl
+hair dye|thuốc nhuộm tóc|She bought some hair dye.|A2|dl
+blow-dry|sấy tạo kiểu|Would you like a blow-dry?|A2|dl
+nail clippers|bấm móng tay|Where are the nail clippers?|A2|dl
+wet wipes|khăn ướt|Bring wet wipes for the baby.|A2|dl
+fabric softener|nước xả vải|I like this fabric softener.|A2|dl
+pallet ticket|phiếu pallet|Stick a pallet ticket on each pallet.|B1|wh
+receiving slip|phiếu nhập kho|Sign the receiving slip, please.|B1|wh
+issue slip|phiếu xuất kho|Fill in the issue slip before taking stock.|B1|wh
+stock card|thẻ kho|Update the stock card after each move.|B1|wh
+near expiry|cận date|Move the near expiry items to the front.|B1|wh
+damaged goods area|khu hàng hỏng|Put it in the damaged goods area.|B1|wh
+scan gun|súng quét mã|The scan gun battery is low.|A2|wh
+barcode label|nhãn mã vạch|The barcode label won't scan.|A2|wh
+stock difference|chênh lệch tồn kho|There is a stock difference of five units.|B1|wh
+That looks great.|Trông tuyệt đấy.|That looks great, thanks!|A2|kn
+Do you take cards?|Có nhận thẻ không?|Do you take cards here?|A2|kn
+Is it far from here?|Có xa đây không?|The post office? Is it far from here?|A2|kn
+How long does it take?|Mất bao lâu?|How long does it take to get to the port?|A2|kn
