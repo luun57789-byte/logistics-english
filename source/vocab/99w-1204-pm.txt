@@ -1,0 +1,18 @@
+front door|cửa trước|Lock the front door, please.|A2|dl
+back door|cửa sau|The delivery came to the back door.|A2|dl
+house key|chìa khóa nhà|I can't find my house key.|A2|dl
+car key|chìa khóa xe|Have you seen my car key?|A2|dl
+school bag|cặp sách|His school bag is very heavy.|A2|dl
+cargo owner|chủ hàng|The cargo owner pays the storage.|B1|sp
+carrier's liability|trách nhiệm của hãng vận chuyển|Carrier's liability is limited.|B1|sp
+supplier's invoice|hóa đơn của nhà cung cấp|The supplier's invoice has the wrong price.|B1|fn
+company stamp|con dấu công ty|Please add the company stamp.|A2|wk
+document pouch|túi đựng chứng từ|Put the papers in the document pouch.|B1|sp
+top shelf|kệ trên cùng|Heavy boxes don't go on the top shelf.|A2|wh
+bottom shelf|kệ dưới cùng|Put the heavy boxes on the bottom shelf.|A2|wh
+Is this yours?|Cái này của bạn à?|Is this yours? I found it on the desk.|A2|kn
+It's not mine.|Không phải của tôi.|Sorry, it's not mine.|A2|kn
+Whose turn is it?|Đến lượt ai?|Whose turn is it to buy coffee?|A2|kn
+It's my turn.|Đến lượt tôi.|Put that away. It's my turn to pay.|A2|kn
+Mind your head.|Coi chừng đụng đầu.|Mind your head, the door is low.|A2|kn
+Watch your step.|Cẩn thận bước chân.|Watch your step, the floor is wet.|A2|kn
