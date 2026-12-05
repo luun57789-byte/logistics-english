@@ -1,0 +1,26 @@
+order for delivery|đặt giao tận nơi|I'd like to order for delivery.|A2|fo
+pick up the order|lấy đồ đã đặt|I'll pick up the order at seven.|A2|fo
+not too sweet|không quá ngọt|An iced tea, not too sweet.|A2|fo
+plate of|một đĩa|A plate of fried rice, please.|A2|fo
+bowl of|một bát|A bowl of noodle soup, please.|A2|fo
+napkin|khăn ăn|Could we have more napkins?|A2|fo
+chilli sauce|tương ớt|Do you have chilli sauce?|A2|fo
+soy sauce|nước tương|Add a little soy sauce.|A2|fo
+fresh herbs|rau thơm|The soup comes with fresh herbs.|A2|fo
+food allergy|dị ứng thực phẩm|Do you have any food allergies?|A2|hl
+third floor|tầng ba|I live on the third floor.|A2|dl
+apartment number|số căn hộ|What's your apartment number?|A2|dl
+gate code|mã cổng|The gate code is 1234.|A2|dl
+delivery driver|người giao hàng|The delivery driver is downstairs.|A2|tr
+call on arrival|gọi khi đến nơi|Please call on arrival.|B1|tr
+leave at the door|để ở cửa|You can leave it at the door.|A2|tr
+estimated arrival|giờ đến dự kiến|The estimated arrival is 6 p.m.|B1|ec
+customer service|chăm sóc khách hàng|Call customer service for help.|A2|ec
+cold food|đồ ăn bị nguội|The food arrived cold.|A2|fo
+missing item|món bị thiếu|There's a missing item in my order.|A2|ec
+I'd like to order...|Tôi muốn đặt...|I'd like to order two coffees.|A2|kn
+Anything to drink?|Uống gì không?|Anything to drink? Just water, thanks.|A2|kn
+That's everything.|Vậy là đủ rồi.|Anything else? No, that's everything.|A2|kn
+How much is it altogether?|Tổng cộng bao nhiêu?|How much is it altogether?|A2|kn
+I'll be downstairs.|Tôi sẽ xuống dưới.|Call me and I'll be downstairs.|A2|kn
+It smells good.|Thơm quá.|Wow, it smells good!|A2|kn
