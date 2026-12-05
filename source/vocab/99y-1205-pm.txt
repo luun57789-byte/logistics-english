@@ -1,0 +1,18 @@
+sign in|ký tên vào sổ|Please sign in at reception.|A2|wk
+free bay|ô bốc xếp trống|Is there a free bay now?|B1|wh
+unload the truck|dỡ hàng xuống xe|We need two people to unload the truck.|A2|wh
+load the truck|xếp hàng lên xe|Load the truck by four o'clock.|A2|wh
+check against|đối chiếu với|Check the goods against the packing list.|B1|wh
+take a photo|chụp ảnh|Take a photo of the damage.|A2|wh
+write it down|ghi lại|Write it down on the slip.|A2|wk
+half pallet|nửa pallet|They ordered a half pallet.|B1|wh
+loose cartons|thùng lẻ|Put the loose cartons on a pallet.|B1|wh
+height limit|giới hạn chiều cao|Check the height limit of the bridge.|B1|tr
+changing room (work)|phòng thay đồ|The changing room is next to the canteen.|A2|fc
+ear protection|bảo vệ tai|Wear ear protection near the machines.|A2|fc
+Stand back.|Lùi lại.|Stand back, please.|A2|kn
+Careful, it's heavy.|Cẩn thận, nặng đấy.|Careful, it's heavy. Lift with your legs.|A2|kn
+Can you give me a hand?|Giúp tôi một tay được không?|Can you give me a hand with this box?|A2|kn
+I've got it.|Tôi cầm được rồi.|Don't worry, I've got it.|A2|kn
+Nearly done.|Sắp xong rồi.|Nearly done, just one more pallet.|A2|kn
+All done.|Xong hết rồi.|All done. The truck can leave.|A2|kn
