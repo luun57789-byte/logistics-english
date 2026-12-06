@@ -1,0 +1,25 @@
+seasonal staff|nhân viên thời vụ|Seasonal staff start next Monday.|B1|wk
+extra trucks|thêm xe tải|We booked extra trucks for the holiday.|B1|tr
+pick and pack|lấy và đóng gói hàng|We pick and pack 2,000 orders a day.|B1|wh
+last order date|ngày đặt hàng cuối|The last order date before Tet is 20 January.|B1|ec
+closed for Tet|nghỉ Tết|The warehouse is closed for Tet from 25 January.|A2|wk
+banh chung|bánh chưng|My family makes banh chung every year.|A2|fo
+We're swamped.|Chúng tôi ngập việc.|Sorry for the delay, we're swamped.|B1|kn
+It's crazy busy.|Bận kinh khủng.|It's crazy busy before Tet.|B1|kn
+We'll catch up tomorrow.|Mai chúng tôi sẽ làm bù.|We'll catch up tomorrow morning.|B1|kn
+picking error|lỗi soạn hàng|Picking errors went down this month.|B1|wh
+wrong quantity|sai số lượng|The customer got the wrong quantity.|A2|wh
+double-check the order|kiểm tra lại đơn|Please double-check the order before packing.|A2|wh
+void fill|vật liệu chèn|Add some void fill so it doesn't move.|B1|pk
+outer carton|thùng ngoài|Write the address on the outer carton.|B1|pk
+inner box|hộp bên trong|Each outer carton has ten inner boxes.|B1|pk
+parcel weight|cân nặng bưu kiện|Check the parcel weight before shipping.|A2|ec
+courier pickup|bên chuyển phát đến lấy hàng|The courier pickup is at 4 p.m.|B1|ec
+handover list|biên bản bàn giao|The driver signs the handover list.|B1|wh
+branch warehouse|kho chi nhánh|The branch warehouse is in Can Tho.|B1|wh
+daily report|báo cáo hằng ngày|Send me the daily report by 6 p.m.|A2|wk
+weekly meeting|họp hằng tuần|The weekly meeting is on Monday.|A2|wk
+pagoda|chùa|We visit the pagoda on the first day of Tet.|A2|tv
+long holiday|kỳ nghỉ dài|We have a long holiday this year.|A2|wk
+book early|đặt sớm|Book early or you won't get a seat.|A2|tv
+Have a good holiday!|Nghỉ lễ vui vẻ!|See you after Tet. Have a good holiday!|A2|kn
