@@ -12,8 +12,6 @@ air option|phương án đi máy bay|Is there an air option for urgent parts?|B1
 express service|dịch vụ nhanh|We can use the express service.|A2|sp
 Still waiting.|Vẫn đang chờ.|Has it arrived? Still waiting.|A2|kn
 I'll keep you updated.|Tôi sẽ cập nhật cho bạn.|I'll keep you updated by email.|A2|kn
-As soon as possible.|Càng sớm càng tốt.|Please reply as soon as possible.|A2|kn
 I appreciate it.|Tôi rất cảm kích.|Thanks for checking. I appreciate it.|A2|kn
 smartwatch|đồng hồ thông minh|My smartwatch counts my steps.|A2|tc
-earphones|tai nghe|I forgot my earphones.|A2|tc
 reset password|đặt lại mật khẩu|Click here to reset your password.|A2|tc
