@@ -1,0 +1,25 @@
+water damage|hư hỏng do nước|The boxes have water damage.|B1|wh
+container rain|đọng hơi nước trong container|Container rain made the cartons wet.|B1|po
+desiccant bag|túi hút ẩm|Put desiccant bags in the container.|B1|pk
+mould|nấm mốc|There was mould on the cartons.|B1|wh
+hole in the roof|lỗ thủng trên nóc|The container has a hole in the roof.|B1|po
+torn bag|bao bị rách|Three torn bags were found.|A2|wh
+leaking drum|thùng phuy bị rò rỉ|A leaking drum was found in the container.|B1|wh
+spillage|sự tràn đổ|Clean up the spillage right away.|B1|wh
+cause of damage|nguyên nhân hư hỏng|We need to find the cause of damage.|B1|wh
+insurance claim|yêu cầu bồi thường bảo hiểm|We filed an insurance claim.|B1|fn
+lost parcel|bưu kiện bị thất lạc|The courier is looking for the lost parcel.|A2|ec
+stolen goods|hàng bị mất cắp|The police found the stolen goods.|B1|wh
+human error|lỗi do con người|It was a simple human error.|B1|wk
+system error|lỗi hệ thống|A system error stopped the printing.|A2|tc
+power failure|sự cố mất điện|A power failure stopped the reefer.|B1|wh
+traffic accident|tai nạn giao thông|There was a traffic accident on the highway.|A2|tv
+road closed|đường bị cấm|The road is closed for repairs.|A2|tv
+engine problem|hỏng máy|The truck has an engine problem.|A2|tr
+breakdown truck|xe cứu hộ|We called a breakdown truck.|A2|tr
+That explains it.|Thảo nào.|The seal was broken? That explains it.|B1|kn
+It must be a mistake.|Chắc là nhầm rồi.|It must be a mistake. Let me check.|A2|kn
+I have no idea.|Tôi không biết nữa.|Where's the key? I have no idea.|A2|kn
+That's strange.|Lạ thật.|That's strange. It was here yesterday.|A2|kn
+Let's find out.|Cùng tìm hiểu xem.|Why is it late? Let's find out.|A2|kn
+It happens.|Chuyện thường thôi.|Don't worry, it happens.|A2|kn
