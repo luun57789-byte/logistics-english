@@ -1,0 +1,19 @@
+new ETA|thời gian đến dự kiến mới|The new ETA is Thursday.|B1|sp
+schedule change|thay đổi lịch tàu|The line sent a schedule change notice.|B1|sp
+skip a port|bỏ qua một cảng|The vessel will skip a port this week.|B1|sp
+connecting vessel|tàu nối|The cargo missed the connecting vessel.|B1|sp
+speed things up|đẩy nhanh|Is there any way to speed things up?|B1|wk
+update the customer|cập nhật cho khách|Please update the customer today.|A2|wk
+weather delay|trễ do thời tiết|The storm caused a weather delay.|B1|sp
+at anchor|neo chờ|The ship is at anchor outside the port.|B1|po
+available for pickup|sẵn sàng để lấy|The container is available for pickup.|B1|po
+pickup appointment|lịch hẹn lấy container|Book a pickup appointment online.|B1|po
+air option|phương án đi máy bay|Is there an air option for urgent parts?|B1|sp
+express service|dịch vụ nhanh|We can use the express service.|A2|sp
+Still waiting.|Vẫn đang chờ.|Has it arrived? Still waiting.|A2|kn
+I'll keep you updated.|Tôi sẽ cập nhật cho bạn.|I'll keep you updated by email.|A2|kn
+As soon as possible.|Càng sớm càng tốt.|Please reply as soon as possible.|A2|kn
+I appreciate it.|Tôi rất cảm kích.|Thanks for checking. I appreciate it.|A2|kn
+smartwatch|đồng hồ thông minh|My smartwatch counts my steps.|A2|tc
+earphones|tai nghe|I forgot my earphones.|A2|tc
+reset password|đặt lại mật khẩu|Click here to reset your password.|A2|tc
