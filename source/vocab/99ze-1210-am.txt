@@ -1,0 +1,17 @@
+shopping trolley|xe đẩy siêu thị|Take a shopping trolley.|A2|sh
+frozen food|đồ đông lạnh|Frozen food is in aisle 7.|A2|sh
+dairy section|quầy sữa|Milk is in the dairy section.|A2|sh
+fresh meat|thịt tươi|The fresh meat counter is at the back.|A2|sh
+queue|hàng người chờ|The queue is very long.|A2|sh
+bulk buy|mua số lượng lớn|Rice is cheaper if you bulk buy.|B1|sh
+meal plan|kế hoạch bữa ăn|I make a meal plan every Sunday.|A2|fo
+grocery delivery|giao hàng tạp hóa|We use grocery delivery on busy weeks.|B1|sh
+store delivery|giao hàng cho cửa hàng|Store deliveries start at 5 a.m.|B1|tr
+shelf replenishment|bổ sung hàng lên kệ|Shelf replenishment is done at night.|B1|wh
+out-of-stock rate|tỷ lệ hết hàng|Our out-of-stock rate is falling.|B1|sc
+promotion stock|hàng khuyến mãi|Promotion stock arrives on Thursday.|B1|sc
+roll cage|xe lồng chở hàng|Load the roll cages for each store.|B1|wh
+Is this on offer?|Cái này có giảm giá không?|Is this on offer this week?|A2|kn
+Where can I find the milk?|Sữa ở đâu vậy?|Excuse me, where can I find the milk?|A2|kn
+Do you need a bag?|Bạn có cần túi không?|Do you need a bag? – No, thanks.|A2|kn
+That's a good deal.|Giá hời đấy.|Two for one? That's a good deal.|A2|kn
