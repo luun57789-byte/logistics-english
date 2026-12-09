@@ -239,7 +239,7 @@ footer{font-size:.8rem;color:var(--muted);padding-block:24px;border-top:1px soli
 </header>
 
 <main class="wrap" id="app"></main>
-<footer class="wrap"><b>Phiên bản 10/12/2026 06:05 · 11633 từ, có IPA UK/US</b> · Âm thanh dùng giọng tiếng Anh có sẵn trên máy bạn; nếu không nghe thấy, hãy kiểm tra âm lượng và chế độ im lặng. Chấm phát âm dựa trên việc máy nhận ra đúng từ bạn đọc, nên đọc chậm, rõ ở nơi yên tĩnh. Tiến độ học lưu trên trình duyệt này. Video mở trên YouTube ở tab mới.</footer>
+<footer class="wrap"><b>Phiên bản 10/12/2026 06:45 · 11645 từ, có IPA UK/US</b> · Âm thanh dùng giọng tiếng Anh có sẵn trên máy bạn; nếu không nghe thấy, hãy kiểm tra âm lượng và chế độ im lặng. Chấm phát âm dựa trên việc máy nhận ra đúng từ bạn đọc, nên đọc chậm, rõ ở nơi yên tĩnh. Tiến độ học lưu trên trình duyệt này. Video mở trên YouTube ở tab mới.</footer>
 
 <script>
 const ICON={
@@ -11927,7 +11927,19 @@ roll cage|xe lồng chở hàng|Load the roll cages for each store.|B1|wh|/ˈrə
 Is this on offer?|Cái này có giảm giá không?|Is this on offer this week?|A2|kn|/ɪz ðɪs ˌɒn ˈɒfə/|/ɪz ðɪs ˌɔn ˈɔfər/
 Where can I find the milk?|Sữa ở đâu vậy?|Excuse me, where can I find the milk?|A2|kn|/ˌweə kæn aɪ ˈfaɪnd ðə ˈmɪlk/|/ˌwɛr kæn aɪ ˈfaɪnd ðə ˈmɪlk/
 Do you need a bag?|Bạn có cần túi không?|Do you need a bag? – No, thanks.|A2|kn|/ˈduː juː ˈniːd ə ˈbæɡ/|/ˈduː juː ˈniːd ə ˈbæɡ/
-That's a good deal.|Giá hời đấy.|Two for one? That's a good deal.|A2|kn|/ðæts ə ˈɡʊd ˈdiːl/|/ðæts ə ˈɡʊd ˈdiːl/`;
+That's a good deal.|Giá hời đấy.|Two for one? That's a good deal.|A2|kn|/ðæts ə ˈɡʊd ˈdiːl/|/ðæts ə ˈɡʊd ˈdiːl/
+reefer booking|đặt container lạnh|The reefer booking is confirmed.|B1|sp|/ˈriːfə ˈbʊkɪŋ/|/ˈriːfər ˈbʊkɪŋ/
+reefer cut-off|hạn chót nhận container lạnh|The reefer cut-off is Tuesday noon.|B1|sp|/ˈriːfə ˈkʌt ˈɒf/|/ˈriːfər ˈkʌt ˈɔf/
+pre-cool|làm lạnh trước|Pre-cool the container before loading.|B1|wh|/ˈpriː ˈkuːl/|/ˈpriː ˈkuːl/
+unplug|rút điện|Don't unplug the container.|A2|po|/ʌnˈplʌɡ/|/ʌnˈplʌɡ/
+frozen shrimp|tôm đông lạnh|We export frozen shrimp to Japan.|A2|sc|/ˈfrəʊzən ˈʃrɪmp/|/ˈfroʊzən ˈʃrɪmp/
+seafood exporter|doanh nghiệp xuất khẩu thủy sản|She works for a seafood exporter.|B1|sc|/ˈsiːfuːd ɛkˈspɔːtə/|/ˈsiːfuːd ɛkˈspɔːrtər/
+export licence|giấy phép xuất khẩu|Do we need an export licence?|B1|cs|/ˈɛkspɔːt ˈlaɪsəns/|/ˈɛkspɔːrt ˈlaɪsəns/
+VGM|khai báo khối lượng tổng đã xác minh|Submit the VGM before the cut-off.|B1|sp|/ˌviː dʒiː ˈɛm/|/ˌviː dʒiː ˈɛm/
+cashew nuts|hạt điều|Vietnam exports a lot of cashew nuts.|A2|fo|/ˈkæʃjuː ˈnʌts/|/ˈkæʃjuː ˈnʌts/
+Will that be all?|Vậy là xong rồi chứ?|Will that be all? – Yes, thanks.|A2|kn|/wɪl ðæt biː ˈɔːl/|/wɪl ðæt biː ˈɔːl/
+I'll send it over.|Tôi sẽ gửi qua ngay.|The booking? I'll send it over.|A2|kn|/aɪl ˈsɛnd ɪt ˈəʊvə/|/aɪl ˈsɛnd ɪt ˈoʊvər/
+Let me check with my team.|Để tôi hỏi lại nhóm.|Let me check with my team and reply.|A2|kn|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/`;
 const VOCAB=RAW.trim().split("\n").map((l,i)=>{const [term,vi,ex,level,topic,uk,us]=l.split("|");return{id:"w"+i,term,vi,ex,level,topic,uk:uk||"",us:us||""}});
 
 /* ============ LISTENING ============ */
@@ -12107,7 +12119,9 @@ LISTEN.push(
   lines:[["Mai","Hi Tom, it's Mai from the warehouse. We just finished unloading your container."],["Tom","Great. Is everything okay?"],["Mai","Not quite. The packing list says 520 cartons, but we only counted 508."],["Tom","Twelve cartons missing? Did you check the seal number?"],["Mai","Yes, the seal was fine and it matched the bill of lading."],["Tom","Then the supplier probably loaded fewer cartons. Can you send me photos?"],["Mai","Sure. I'll also send the tally sheet signed by the driver."],["Tom","Thanks. I'll contact the supplier today and ask them to ship the rest with the next order."],["Mai","Okay. Should we put the goods into stock now?"],["Tom","Yes, please. Just mark the receipt as a short delivery."]],
   qs:[["How many cartons are missing?",["Eight","Twelve","Twenty"],1],["What was wrong with the seal?",["It was broken","It did not match","Nothing, it was fine"],2],["What will Tom do?",["Contact the supplier","Call the driver","Return the goods"],0]]},{id:"l21",level:"A2",title:"Ordering food by phone",vi:"Gọi đồ ăn qua điện thoại",
   lines:[["Staff","Hello, Pho Hanoi. How can I help you?"],["Linh","Hi, I'd like to order some food for delivery, please."],["Staff","Sure. What would you like?"],["Linh","Two bowls of beef noodle soup and one plate of fried spring rolls."],["Staff","Would you like anything to drink?"],["Linh","Yes, two iced teas, please. Not too sweet."],["Staff","Okay. What's your address?"],["Linh","It's 25 Tran Phu Street, on the third floor."],["Staff","That's 185,000 dong. It will take about thirty minutes."],["Linh","Great. Can I pay by bank transfer when it arrives?"],["Staff","Yes, of course. Thank you!"]],
-  qs:[["How many bowls of noodle soup does Linh order?",["One","Two","Three"],1],["What does she want to drink?",["Iced tea","Coffee","Water"],0],["How long will the delivery take?",["About fifteen minutes","About thirty minutes","About an hour"],1]]}
+  qs:[["How many bowls of noodle soup does Linh order?",["One","Two","Three"],1],["What does she want to drink?",["Iced tea","Coffee","Water"],0],["How long will the delivery take?",["About fifteen minutes","About thirty minutes","About an hour"],1]]},{id:"l22",level:"B1",title:"Booking a reefer container",vi:"Đặt container lạnh",
+  lines:[["Agent","Good morning, Sea Star Shipping. How can I help?"],["Nam","Hi, I'd like to book one forty-foot reefer to Tokyo next week."],["Agent","Sure. What is the cargo?"],["Nam","Frozen shrimp. The set temperature is minus eighteen."],["Agent","Okay. Our vessel leaves on Thursday. The cut-off for reefers is Tuesday at noon."],["Nam","That's fine. Can we pick up the empty container on Monday?"],["Agent","Yes. I'll send the booking confirmation by email. Please plug the reefer in at the factory as soon as it arrives."],["Nam","Of course. Do you need the temperature log?"],["Agent","Yes, please send it with the shipping instructions."],["Nam","Great, thanks for your help."]],
+  qs:[["What cargo is Nam shipping?",["Fresh fruit","Frozen shrimp","Ice cream"],1],["When is the reefer cut-off?",["Monday morning","Tuesday at noon","Thursday"],1],["What should Nam send with the shipping instructions?",["The temperature log","The invoice","Photos of the cargo"],0]]}
 );
 READ.push(
  {id:"r8",level:"A2",title:"My morning routine",vi:"Thói quen buổi sáng của tôi",glossary:["wake up","have breakfast","commute","traffic","on time"],
