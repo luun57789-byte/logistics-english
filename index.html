@@ -239,7 +239,7 @@ footer{font-size:.8rem;color:var(--muted);padding-block:24px;border-top:1px soli
 </header>
 
 <main class="wrap" id="app"></main>
-<footer class="wrap"><b>Phiên bản 10/12/2026 06:46 · 11645 từ, có IPA UK/US</b> · Âm thanh dùng giọng tiếng Anh có sẵn trên máy bạn; nếu không nghe thấy, hãy kiểm tra âm lượng và chế độ im lặng. Chấm phát âm dựa trên việc máy nhận ra đúng từ bạn đọc, nên đọc chậm, rõ ở nơi yên tĩnh. Tiến độ học lưu trên trình duyệt này. Video mở trên YouTube ở tab mới.</footer>
+<footer class="wrap"><b>Phiên bản 10/12/2026 18:45 · 11656 từ, có IPA UK/US</b> · Âm thanh dùng giọng tiếng Anh có sẵn trên máy bạn; nếu không nghe thấy, hãy kiểm tra âm lượng và chế độ im lặng. Chấm phát âm dựa trên việc máy nhận ra đúng từ bạn đọc, nên đọc chậm, rõ ở nơi yên tĩnh. Tiến độ học lưu trên trình duyệt này. Video mở trên YouTube ở tab mới.</footer>
 
 <script>
 const ICON={
@@ -11939,7 +11939,18 @@ VGM|khai báo khối lượng tổng đã xác minh|Submit the VGM before the cu
 cashew nuts|hạt điều|Vietnam exports a lot of cashew nuts.|A2|fo|/ˈkæʃuː ˈnʌts/|/ˈkæʃuː ˈnʌts/
 Will that be all?|Vậy là xong rồi chứ?|Will that be all? – Yes, thanks.|A2|kn|/wɪl ðæt biː ˈɔːl/|/wɪl ðæt biː ˈɔːl/
 I'll send it over.|Tôi sẽ gửi qua ngay.|The booking? I'll send it over.|A2|kn|/aɪl ˈsɛnd ɪt ˈəʊvə/|/aɪl ˈsɛnd ɪt ˈoʊvər/
-Let me check with my team.|Để tôi hỏi lại nhóm.|Let me check with my team and reply.|A2|kn|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/`;
+Let me check with my team.|Để tôi hỏi lại nhóm.|Let me check with my team and reply.|A2|kn|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/|/ˈlɛt ˌmiː ˈtʃɛk wɪð maɪ ˈtiːm/
+shallow end|chỗ nước nông|Kids stay in the shallow end.|A2|sp|/ˈʃæləʊ ˈɛnd/|/ˈʃæloʊ ˈɛnd/
+deep end|chỗ nước sâu|Don't go to the deep end yet.|A2|sp|/ˈdiːp ˈɛnd/|/ˈdiːp ˈɛnd/
+goggles|kính bơi|I forgot my goggles.|A2|sp|/ˈɡɒɡəlz/|/ˈɡɑːɡəlz/
+lifeguard|nhân viên cứu hộ|The lifeguard blew the whistle.|A2|sp|/ˈlaɪfɡɑːd/|/ˈlaɪfɡɑːrd/
+adult class|lớp cho người lớn|There's an adult class on Tuesdays.|A2|sp|/ˈædʌlt ˈklæs/|/əˈdʌlt ˈklæs/
+coach (sport)|huấn luyện viên|Our coach is very patient.|A2|sp|/ˈkəʊtʃ/|/ˈkoʊtʃ/
+pickleball|pickleball|Pickleball is very popular now.|A2|sp|/ˈpɪklɪˌbɔːl/|/ˈpɪklɪˌbɔːl/
+step count|số bước chân|My step count today is 10,000.|A2|hl|/ˈstɛp ˈkaʊnt/|/ˈstɛp ˈkaʊnt/
+stay fit|giữ dáng, khỏe mạnh|I walk every day to stay fit.|A2|hl|/ˈsteɪ ˈfɪt/|/ˈsteɪ ˈfɪt/
+Don't give up.|Đừng bỏ cuộc.|It's hard, but don't give up.|A2|kn|/ˈdəʊnt ˈɡɪv ˈʌp/|/ˈdoʊnt ˈɡɪv ˈʌp/
+I'm out of breath.|Tôi hết hơi rồi.|Wait, I'm out of breath.|A2|kn|/aɪm ˌaʊtəv ˈbrɛθ/|/aɪm ˌaʊtəv ˈbrɛθ/`;
 const VOCAB=RAW.trim().split("\n").map((l,i)=>{const [term,vi,ex,level,topic,uk,us]=l.split("|");return{id:"w"+i,term,vi,ex,level,topic,uk:uk||"",us:us||""}});
 
 /* ============ LISTENING ============ */
@@ -12151,7 +12162,9 @@ READ.push(
   text:["Last Monday, Hoa woke up with a sore throat and a high fever. She called her manager and said she could not come to work. Then she booked an appointment at a clinic near her home.","At the clinic, she showed her health insurance card and waited for twenty minutes. The doctor checked her temperature and looked at her throat. He said it was only a bad cold, not anything serious.","The doctor gave her a prescription for some medicine and told her to drink a lot of warm water. He also said she should rest at home for two days. Hoa bought the medicine at the pharmacy next door.","On Wednesday, she felt much better and went back to work. Her colleagues were happy to see her again."],
   qs:[["Why did Hoa go to the doctor?",["She had a sore throat and a fever","She hurt her arm","She needed a yearly check-up"],0],["What did the doctor say?",["She needed an x-ray","It was only a bad cold","She had to stay in hospital"],1],["When did Hoa go back to work?",["On Tuesday","On Wednesday","On Friday"],1]]},{id:"r17",level:"B1",title:"A busy day before Tet",vi:"Một ngày bận rộn trước Tết",glossary:["peak season","overtime","backlog","extra trucks","deadline"],
   text:["Every year, the weeks before Tet are the busiest time at the distribution centre where Khoa works as a shift supervisor. Shops want more stock than usual, and every customer wants their goods delivered before the holiday.","This year, orders were forty per cent higher than normal. To handle the peak season, the company hired twenty temporary workers and asked the team to work overtime on weekends. They also booked extra trucks from two local transport companies.","On the busiest day, the team picked and packed more than three thousand orders. Some orders were delayed because one truck broke down, so Khoa called the customers to explain and gave them a new delivery time. By the evening, there was still a small backlog, but it was cleared the next morning.","Khoa says the most important thing in peak season is planning early. The team checks stock levels a month before Tet and agrees on a clear cut-off date for orders."],
-  qs:[["How much higher were orders this year?",["Twenty per cent","Forty per cent","Sixty per cent"],1],["Why were some orders delayed?",["A truck broke down","Workers were sick","The system stopped"],0],["What does Khoa think is most important?",["Hiring more workers","Planning early","Raising prices"],1]]}
+  qs:[["How much higher were orders this year?",["Twenty per cent","Forty per cent","Sixty per cent"],1],["Why were some orders delayed?",["A truck broke down","Workers were sick","The system stopped"],0],["What does Khoa think is most important?",["Hiring more workers","Planning early","Raising prices"],1]]},{id:"r18",level:"A2",title:"Learning to swim",vi:"Học bơi",glossary:["swimming pool","lesson","coach","nervous","confident"],
+  text:["Last summer, Tuan decided to learn to swim. He was thirty years old and he could not swim at all. He felt a little embarrassed, but his daughter was taking lessons, so he wanted to swim with her.","He joined an adult class at a swimming pool near his office. The class met three evenings a week after work. On the first day, he was very nervous and stayed in the shallow end. The coach was patient and taught him how to breathe and float.","After a month, Tuan could swim twenty-five metres without stopping. After three months, he felt confident in deep water. Now he swims every Sunday morning with his daughter, and he says it is the best part of his week."],
+  qs:[["Why did Tuan want to learn to swim?",["For his job","To swim with his daughter","His doctor told him to"],1],["How often did the class meet?",["Once a week","Three evenings a week","Every day"],1],["What could he do after a month?",["Swim twenty-five metres","Swim in the sea","Teach his daughter"],0]]}
 );
 
 /* ============ SHADOWING ============ */
