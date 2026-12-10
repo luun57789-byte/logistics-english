@@ -1,6 +1,5 @@
 rate request|yêu cầu báo giá cước|I sent a rate request this morning.|B1|sp
 wooden furniture|đồ gỗ nội thất|We export wooden furniture to the US.|A2|sc
-cbm|mét khối|The cargo is 28 cbm.|B1|pk
 compare prices|so sánh giá|Let's compare prices before we book.|A2|sh
 cheaper option|lựa chọn rẻ hơn|Is there a cheaper option?|A2|sh
 the same as|giống như|This box is the same as that one.|A2|gt
