@@ -1,0 +1,11 @@
+transport planner|nhân viên điều phối vận tải|Ask the transport planner for the route.|B1|tr
+group by area|gom theo khu vực|Group the orders by area first.|B1|tr
+back and forth|đi đi lại lại|Don't drive back and forth across town.|A2|tr
+stop (delivery)|điểm dừng giao hàng|The driver has twelve stops today.|A2|tr
+on foot|đi bộ|It's ten minutes on foot.|A2|tv
+get off|xuống xe|Get off at the third stop.|A2|tv
+get on|lên xe|Get on the bus at the market.|A2|tv
+turn left|rẽ trái|Turn left at the bank.|A2|tv
+crossroads|ngã tư|Stop at the crossroads.|A2|tv
+How do I get to...?|Làm sao để đến...?|How do I get to the port?|A2|kn
+I'm lost.|Tôi bị lạc rồi.|Excuse me, I'm lost.|A2|kn
